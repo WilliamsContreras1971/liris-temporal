@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "liris-temporal"
+version = "1.0.0"
+description = "Cross-dataset temporal ensembling of adult facial-expression experts on LIRIS-CSE (Experiment 1)"
+readme = "README.md"
+requires-python = ">=3.9,<3.13"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Williams Contreras-Higuera", email = "WilliamsContreras1971@users.noreply.github.com" }]
+dependencies = [
+    "numpy>=1.24,<2",
+    "pandas>=2.0",
+    "scipy>=1.11",
+    "scikit-learn>=1.3",
+    "PyWavelets>=1.4",
+    "PyYAML>=6.0",
+    "tqdm>=4.65",
+]
+
+[project.optional-dependencies]
+train = ["torch>=2.1,<2.3"]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+liris-pack = "liris_temporal.cli:pack_main"
+liris-train-source = "liris_temporal.cli:train_source_main"
+liris-adapt = "liris_temporal.cli:adapt_main"
+liris-evaluate = "liris_temporal.cli:evaluate_main"
+liris-ensemble = "liris_temporal.cli:ensemble_main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

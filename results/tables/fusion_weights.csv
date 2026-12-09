@@ -1,0 +1,16 @@
+seed,class,w_mmi,w_ck
+42,Disgust,0.90,0.10
+42,Fear,0.00,1.00
+42,Happiness,0.50,0.50
+42,Sadness,0.40,0.60
+42,Surprise,0.50,0.50
+1,Disgust,0.80,0.20
+1,Fear,0.50,0.50
+1,Happiness,0.60,0.40
+1,Sadness,0.60,0.40
+1,Surprise,0.20,0.80
+2,Disgust,0.90,0.10
+2,Fear,0.50,0.50
+2,Happiness,0.50,0.50
+2,Sadness,0.60,0.40
+2,Surprise,0.50,0.50

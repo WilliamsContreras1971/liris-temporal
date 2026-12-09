@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, cite the associated manuscript."
+type: software
+title: "liris-temporal: cross-dataset temporal ensembling on LIRIS-CSE"
+version: 1.0.0
+license: Apache-2.0
+authors:
+  - family-names: "Contreras-Higuera"
+    given-names: "Williams"
+    email: "WilliamsContreras1971@users.noreply.github.com"
+repository-code: "https://github.com/WilliamsContreras1971/liris-temporal"
+abstract: "Reference implementation of Experiment 1: adult CK+ and MMI experts, head-only adaptation to LIRIS-CSE, and class-specific late fusion."

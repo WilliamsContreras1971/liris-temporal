@@ -1,0 +1,11 @@
+level,class,precision,recall,f1,support
+video_soft,Disgust,1.0,0.3333333333333333,0.5,3
+video_soft,Fear,0.75,0.375,0.5,8
+video_soft,Happiness,0.7647058823529411,0.9285714285714286,0.8387096774193549,14
+video_soft,Sadness,1.0,0.875,0.9333333333333333,8
+video_soft,Surprise,0.5714285714285714,0.8,0.6666666666666666,10
+video_hard,Disgust,1.0,0.3333333333333333,0.5,3
+video_hard,Fear,0.75,0.375,0.5,8
+video_hard,Happiness,0.75,0.8571428571428571,0.8,14
+video_hard,Sadness,1.0,0.875,0.9333333333333333,8
+video_hard,Surprise,0.5333333333333333,0.8,0.64,10
