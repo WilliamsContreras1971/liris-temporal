@@ -10,7 +10,10 @@ LIRIS-CSE is distributed by the LIRIS laboratory for scientific research. Access
 and terms must be obtained from the original providers. We use 196 videos from
 12 children, five classes, with pseudonymous identifiers S1–S12 assigned for this
 study. The split lists in `splits/` contain only video names, labels and the
-pseudonymous subject id.
+pseudonymous subject id. `splits/liris_metadata.csv` is the compact
+reviewer-facing union: `video_id,child_id,emotion,partition` for all 196 videos
+(153 train / 43 test, 10/2 children, child-disjoint). No frames or recordings
+are included; see [`splits/README.md`](../splits/README.md).
 
 ## CK+ and MMI
 

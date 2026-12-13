@@ -151,7 +151,7 @@ probabilities from the training children and frozen before test.
 
 ```
 src/liris_temporal/     packing, data, models, training, transfer, fusion, evaluation, stats, CLI
-splits/                 LIRIS S1–S10 and S11–S12 video lists with labels/subjects
+splits/                 LIRIS S1–S10 / S11–S12 lists + liris_metadata.csv
 results/probs/          score matrices and reference labels behind every table
 results/tables/         CSV tables used by the paper
 scripts/verify_tables.py
