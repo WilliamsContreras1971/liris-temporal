@@ -1,7 +1,8 @@
 # Released result artefacts
 
 - `tables/` contains the CSV tables used by the paper. Every aggregate is
-  recomputed by `scripts/verify_tables.py`.
+  recomputed by `scripts/verify_tables.py`; the soft-voting bootstrap is
+  regenerated and checked by `scripts/bootstrap_soft.py`.
 - `probs/` contains the score matrices behind those tables:
   - `reference.npz`: integer targets, pseudonymous clip ids, class list.
   - `scratch_s42.npy`: LIRIS-only BiMamba baseline (seed 42).

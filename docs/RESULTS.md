@@ -76,6 +76,23 @@ Every interval includes zero. The point estimates favour the ensemble, but the
 evidence is descriptive on 43 videos from two children; the bootstrap does not
 remove dependence between videos of the same child.
 
+## Paired video bootstrap: soft voting
+
+Same protocol as the hard-voting table: B = 1,000, the 43 videos are resampled
+with replacement, and the same indices are used for the ensemble and the
+baseline in every replicate (seed 42). Soft-voting predictions are the argmax of
+the mean sequence probabilities.
+
+| Baseline | Δ accuracy | 95% CI | P(win) | Δ UAR | 95% CI | P(win) |
+|---|---|---|---|---|---|---|
+| BiMamba scratch | +4.65 | [−4.65, +16.34] | 0.753 | +4.50 | [−6.12, +16.67] | 0.775 |
+| MMI expert | +11.63 | [−2.33, +25.64] | 0.912 | +5.33 | [−11.24, +20.72] | 0.757 |
+| CK+ expert | +2.33 | [−4.65, +11.63] | 0.617 | +6.10 | [−4.46, +20.50] | 0.759 |
+
+The observed differences are recomputed directly from the soft-voting
+predictions and verified by `scripts/bootstrap_soft.py`; the same script writes
+`results/tables/paired_bootstrap_soft.csv` and `.json`.
+
 ## Files
 
 | File | Content |

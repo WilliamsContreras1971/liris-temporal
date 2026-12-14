@@ -1,0 +1,7 @@
+baseline,metric,delta_pp,ci95_low_pp,ci95_high_pp,p_win,n_resamples,seed,voting,ensemble,script
+scratch,accuracy,4.651162790697683,-4.651162790697683,16.337209302325537,0.753,1000,42,soft,seed42,scripts/bootstrap_soft.py
+scratch,uar,4.499999999999993,-6.121922348484849,16.666666666666657,0.775,1000,42,soft,seed42,scripts/bootstrap_soft.py
+mmi,accuracy,11.627906976744192,-2.3255813953488413,25.639534883720888,0.912,1000,42,soft,seed42,scripts/bootstrap_soft.py
+mmi,uar,5.3333333333333215,-11.242063492063501,20.7172619047619,0.757,1000,42,soft,seed42,scripts/bootstrap_soft.py
+ck,accuracy,2.3255813953488484,-4.651162790697683,11.627906976744178,0.617,1000,42,soft,seed42,scripts/bootstrap_soft.py
+ck,uar,6.095238095238088,-4.463636363636355,20.501388888888886,0.759,1000,42,soft,seed42,scripts/bootstrap_soft.py

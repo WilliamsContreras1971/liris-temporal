@@ -1,0 +1,92 @@
+{
+  "experiment": "Experiment 1 (LIRIS-CSE)",
+  "comparison": "ensemble seed 42 minus baseline",
+  "voting": "soft",
+  "n_sequences": 2399,
+  "n_videos": 43,
+  "n_resamples": 1000,
+  "seed": 42,
+  "resampling": "paired video bootstrap; same 43 videos and same indices for ensemble and baseline in every replicate",
+  "probs": "results/probs",
+  "script": "scripts/bootstrap_soft.py",
+  "results": [
+    {
+      "baseline": "scratch",
+      "metric": "accuracy",
+      "delta_pp": 4.651162790697683,
+      "ci95_low_pp": -4.651162790697683,
+      "ci95_high_pp": 16.337209302325537,
+      "p_win": 0.753,
+      "n_resamples": 1000,
+      "seed": 42,
+      "voting": "soft",
+      "ensemble": "seed42",
+      "script": "scripts/bootstrap_soft.py"
+    },
+    {
+      "baseline": "scratch",
+      "metric": "uar",
+      "delta_pp": 4.499999999999993,
+      "ci95_low_pp": -6.121922348484849,
+      "ci95_high_pp": 16.666666666666657,
+      "p_win": 0.775,
+      "n_resamples": 1000,
+      "seed": 42,
+      "voting": "soft",
+      "ensemble": "seed42",
+      "script": "scripts/bootstrap_soft.py"
+    },
+    {
+      "baseline": "mmi",
+      "metric": "accuracy",
+      "delta_pp": 11.627906976744192,
+      "ci95_low_pp": -2.3255813953488413,
+      "ci95_high_pp": 25.639534883720888,
+      "p_win": 0.912,
+      "n_resamples": 1000,
+      "seed": 42,
+      "voting": "soft",
+      "ensemble": "seed42",
+      "script": "scripts/bootstrap_soft.py"
+    },
+    {
+      "baseline": "mmi",
+      "metric": "uar",
+      "delta_pp": 5.3333333333333215,
+      "ci95_low_pp": -11.242063492063501,
+      "ci95_high_pp": 20.7172619047619,
+      "p_win": 0.757,
+      "n_resamples": 1000,
+      "seed": 42,
+      "voting": "soft",
+      "ensemble": "seed42",
+      "script": "scripts/bootstrap_soft.py"
+    },
+    {
+      "baseline": "ck",
+      "metric": "accuracy",
+      "delta_pp": 2.3255813953488484,
+      "ci95_low_pp": -4.651162790697683,
+      "ci95_high_pp": 11.627906976744178,
+      "p_win": 0.617,
+      "n_resamples": 1000,
+      "seed": 42,
+      "voting": "soft",
+      "ensemble": "seed42",
+      "script": "scripts/bootstrap_soft.py"
+    },
+    {
+      "baseline": "ck",
+      "metric": "uar",
+      "delta_pp": 6.095238095238088,
+      "ci95_low_pp": -4.463636363636355,
+      "ci95_high_pp": 20.501388888888886,
+      "p_win": 0.759,
+      "n_resamples": 1000,
+      "seed": 42,
+      "voting": "soft",
+      "ensemble": "seed42",
+      "script": "scripts/bootstrap_soft.py"
+    }
+  ]
+}

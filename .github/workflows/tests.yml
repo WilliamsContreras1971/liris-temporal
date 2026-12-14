@@ -23,3 +23,5 @@ jobs:
         run: pytest -q
       - name: Verify released tables
         run: python scripts/verify_tables.py
+      - name: Verify soft-voting bootstrap
+        run: python scripts/bootstrap_soft.py --check
