@@ -1,6 +1,6 @@
 # LIRIS-CSE identifier metadata
 
-`splits/liris_metadata.csv` is the compact split artefact for reviewers:
+`splits/liris_metadata.csv` is the compact split artefact:
 
 | Column | Meaning |
 |---|---|
@@ -19,7 +19,7 @@ underlying recordings remain subject to the original corpus licence and are not
 redistributed here.
 
 `liris_train_split.csv` and `liris_test_split.csv` are the files consumed by
-`liris-pack`; `liris_metadata.csv` is the human-readable union for reviewers.
+`liris-pack`; `liris_metadata.csv` is the human-readable union.
 
 ## Table 1 — LIRIS-CSE distribution
 

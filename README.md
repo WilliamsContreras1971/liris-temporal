@@ -33,7 +33,7 @@ The paired video bootstrap on hard voting gives accuracy differences of
 interval includes zero. The result is descriptive, not a claim of broad
 statistical superiority on 43 videos from two children.
 
-## What a reviewer can verify without the data
+## What you can verify without the data
 
 The corpora cannot be redistributed, so retraining is not possible without
 access. Two things are:
@@ -159,11 +159,17 @@ docs/                   PROTOCOL, DATA, RESULTS, REPRODUCIBILITY
 tests/                  unit tests on synthetic fixtures (no corpora needed)
 ```
 
+## Dataset sources
+
+LIRIS-CSE, CK+, MMI and DFEW are cited in
+[`docs/DATASETS.md`](docs/DATASETS.md); no recordings are redistributed. The
+LIRIS-CSE identifier table is in [`splits/liris_metadata.csv`](splits/liris_metadata.csv).
+
 ## Citation and licence
 
 Code is released under Apache-2.0 (see [`LICENSE`](LICENSE)). The corpora keep
 their own terms; see [`docs/DATA.md`](docs/DATA.md). Citation metadata is in
 [`CITATION.cff`](CITATION.cff).
 
-The repository is private during peer review and will be released publicly with
-a Zenodo DOI upon acceptance of the article.
+The code, split tables and score matrices are available in this repository at
+https://github.com/WilliamsContreras1971/liris-temporal.
